@@ -1,27 +1,50 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>LiquIDity privacy policy</title>
+<title>Liquidity privacy policy</title>
 <style>body{max-width:720px;margin:0 auto;padding:32px 20px;font-family:system-ui,sans-serif;line-height:1.6;color:#1E1812;background:#FBF8F3}h1{font-size:28px}h2{font-size:19px;margin-top:28px}</style></head>
 <body>
-<h1>LiquIDity privacy policy</h1>
-<p>Last updated: October 13, 2026</p>
-<p>LiquIDity is a home-bar inventory app made by Dwayne Gooden (NeoPulse Solutions). This page explains what the app stores and why.</p>
-<h2>What the app stores</h2>
+<h1>Liquidity privacy policy</h1>
+<p>Version of 26 November 2026. Liquidity is published by Kardiac.</p>
+<h2>The short version</h2>
 <ul>
-<li><b>Your bar:</b> bottles, fill levels, prices you enter, lists, notes and the photos you take. These stay on your phone. If you sign in, they also sync to the app's private cloud database so you can use another phone and share with people you invite.</li>
-<li><b>Your account:</b> when you sign in with Google, Apple or email, the app receives your name, email address and profile picture. It uses them only to identify you and show your name to people in your sharing circle.</li>
-<li><b>Shared catalog:</b> bottles you choose to share (name, details, cut-out photo, 3D model) are visible to members of your circle.</li>
-<li><b>Google Drive backup (optional):</b> if you turn it on, the app saves a backup file to a private app folder in your own Google Drive. Only the app can see that folder; the developer cannot.</li>
+<li>Your bar lives on your phone. Liquidity works with no account, no ads and no analytics.</li>
+<li>Nothing leaves your phone unless you use a feature that needs the internet. Each one is listed below with what it sends.</li>
+<li>Signing in, sharing with friends, syncing and Claude (cloud) are all optional and off until you choose them.</li>
+<li>Liquidity is for adults of legal drinking age where they live.</li>
 </ul>
-<h2>What the app does not do</h2>
+<h2>What stays on your phone</h2>
 <ul>
-<li>No ads, no tracking, no selling or sharing of your data with anyone.</li>
-<li>Optional AI features run on your phone. Your photos are not sent to an AI service.</li>
+<li>Your bottles, fill levels, prices you paid, stores, notes, shelves, wish and shopping lists, guests, drinks, recipes, tasting flights and settings.</li>
+<li>Automatic backups, in Liquidity's own folder. On Android they are included in your phone's own backup to your Google account, if you have that switched on; the sign-in and sync details are left out of it.</li>
+<li>The diagnostics log (Settings &gt; Diagnostics &gt; Log). Email addresses, long numbers, keys and file paths are removed before anything is written to it. It leaves the phone only if you share it.</li>
+<li>A record of how much Claude (cloud) you used (Settings &gt; Claude usage).</li>
+<li>The text Liquidity reads from photos on the phone (labels, receipts, count sheets) and the on-device AI features. They run on the phone itself.</li>
 </ul>
-<h2>Where data is kept</h2>
-<p>Cloud data is stored with Supabase (United States) and protected so that only you and the people you invite can see it.</p>
-<h2>Deleting your data</h2>
-<p>You can delete bottles, photos and your account from the app's settings, or email the address below and everything tied to your account will be deleted.</p>
+<h2>When something leaves your phone</h2>
+<p>Only for the features below, and only when you use them. Your phone's internet (IP) address is seen by every server it connects to.</p>
+<ul>
+<li><b>Barcode lookups.</b> A barcode that is not in the bundled catalog is looked up on Open Food Facts and, if needed, UPCitemdb. They receive the barcode. Answers are kept on the phone for up to 90 days.</li>
+<li><b>Cocktail recipes.</b> Searching for recipes beyond the bundled classics asks TheCocktailDB. It receives what you search for or the ingredient names.</li>
+<li><b>Photos for backgrounds and headers.</b> The Photo splash, the Bartender headers, the Speakeasy wall and "Did you know?" pictures come from photo services (Settings &gt; Catalog sources &amp; licences lists them). They receive a search word. Pixabay, Pexels, Unsplash and the Smithsonian are reached through Liquidity's own photo server, which holds the keys; when you are signed in, that server is also told who is asking, so it can turn away strangers.</li>
+<li><b>Model downloads.</b> Bottle finder and Bottle matcher download their model files from Google's MediaPipe model storage the first time you turn them on. Gemini Nano (Android) and Apple Intelligence (iPhone) are downloaded and managed by your phone's system, not by Liquidity.</li>
+<li><b>Sign-in, sync and sharing (optional).</b> If you sign in with your email address, Liquidity uses its own Supabase project. It stores your email address, your bar and lists (including prices you paid, stores and notes, so your own devices stay in step), your circles, invites and shared recipes, tasting flights and the wrong-match reports you send. People in your circle see your bottles, fill levels and lists only if you turn on Share my bar, and never what you paid, where you bought a bottle or your bottle notes. Settings &gt; Account &amp; sharing &gt; Delete my account deletes your account and everything synced with it from the server; the bar on your phone stays.</li>
+<li><b>Claude (cloud) (optional).</b> Each Claude feature is off until you turn it on and needs you to be signed in. It sends a photo (a receipt, a bottle label or your shelf) or the names of the bottles in your bar to Liquidity's own server, which asks Anthropic's Claude to read it and sends the answer back. A shelf scan also sends the names of the bottles already in your bar. Nothing else is sent: no prices you paid, notes, guests or location. Photos are not stored. The server counts your requests so it can keep to a monthly limit.</li>
+<li><b>Shopping list sync (optional).</b> If you connect Google Tasks or Microsoft To Do, your shopping list's item names and ticks are sent to that account. Nothing else from your bar is sent. Disconnect removes the sign-in from the phone. Apple Reminders on iPhone stays on the phone and in your own iCloud.</li>
+<li><b>Report a problem and Suggest a feature.</b> Nothing is sent until you press Send. By email, your own email app opens with the report and you send it. In a build set up for it you can instead send it to Liquidity's own server. A screenshot and diagnostics are added only if you switch them on, and you see them first. Diagnostics are counts, settings by name, build and device details and the recent log; never bottle, brand, price, list or shelf names, notes, photos or places.</li>
+<li><b>Guest menu on Wi-Fi.</b> While you serve the menu, guests on the same Wi-Fi open a page on your phone. It never goes over the internet, and it stops when you stop serving.</li>
+<li><b>Links you open.</b> Store searches, maps, image searches and source links open in your browser or maps app. Liquidity only hands them the search words in the link.</li>
+</ul>
+<h2>Permissions</h2>
+<ul>
+<li><b>Camera:</b> barcodes, labels, receipts, count sheets, photos of your bottles. Only while you are using it.</li>
+<li><b>Location:</b> approximate only, asked when you tap Find near me, and used only to build the maps search. It is not stored or sent anywhere by Liquidity.</li>
+<li><b>Notifications:</b> prep timers and freshness reminders you set.</li>
+<li><b>NFC:</b> reading and writing bottle tags, when you hold a tag to the phone.</li>
+</ul>
+<h2>Children</h2>
+<p>Liquidity is not for children and does not knowingly collect anything from them.</p>
+<h2>Changes</h2>
+<p>If Liquidity starts sending anything new, this policy and the list in Settings &gt; Legal &amp; credits are updated in the same release, and the What's New notes say so.</p>
 <h2>Contact</h2>
-<p>dwayneg9+Liquidity@hotmail.com</p>
+<p>Use Report a problem in Settings &gt; About, or email dwayneg9+Liquidity@hotmail.com.</p>
 </body></html>
